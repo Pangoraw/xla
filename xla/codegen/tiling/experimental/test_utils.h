@@ -26,7 +26,6 @@ limitations under the License.
 #include "xla/codegen/tiling/experimental/tiling_space.h"
 #include "xla/hlo/analysis/indexing_test_utils.h"
 #include "xla/shape.h"
-#include "xla/shape_util.h"
 
 namespace xla::gpu::experimental {
 
